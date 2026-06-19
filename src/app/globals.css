@@ -24,3 +24,145 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes auraPulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 14px var(--aura-glow)) drop-shadow(0 0 28px var(--aura-glow));
+  }
+  50% {
+    filter: drop-shadow(0 0 26px var(--aura-glow)) drop-shadow(0 0 48px var(--aura-glow));
+  }
+}
+
+@keyframes levelFlash {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.06);
+  }
+}
+
+/* Pet mood animations */
+
+@keyframes petShiver {
+  0%,
+  100% {
+    transform: rotate(-2deg) translateY(0);
+    opacity: 0.85;
+  }
+  25% {
+    transform: rotate(2deg) translateY(1px);
+    opacity: 0.78;
+  }
+  50% {
+    transform: rotate(-1deg) translateY(0);
+    opacity: 0.9;
+  }
+  75% {
+    transform: rotate(1deg) translateY(1px);
+    opacity: 0.78;
+  }
+}
+
+@keyframes petBob {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-7px) scale(1.02);
+  }
+}
+
+@keyframes petBounceSpin {
+  0% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-15px) scale(1.08) rotate(-6deg);
+  }
+  40% {
+    transform: translateY(0) scale(1.02) rotate(6deg);
+  }
+  60% {
+    transform: translateY(-10px) scale(1.1) rotate(-4deg);
+  }
+  80% {
+    transform: translateY(0) scale(1.04) rotate(3deg);
+  }
+  100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes eyeBlink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes auraTextPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  50% {
+    transform: scale(1.04);
+    filter: brightness(1.25);
+  }
+}
+
+@keyframes ctaPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0px 0px var(--cta-glow);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 30px 6px var(--cta-glow);
+    transform: scale(1.03);
+  }
+}
